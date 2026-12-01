@@ -1,0 +1,4 @@
+oracledb>=2.0
+pystray
+pillow
+sv-ttk

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+*.log
+instantclient/
+instantclient_tmp/
+build/
+dist/
+# Código do WinThor (proprietário): nunca no repositório
+buscaprecos*
+*.sql
+config.dat
+config.tmp
+*.log
+status.json
+consultas/
